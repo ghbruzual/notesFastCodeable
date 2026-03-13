@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notes Fast</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Oswald:wght@200..700&family=Playwrite+AR:wght@100..400&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="msj">
+        <h1>Mensajitos</h1>
+        <p>Mensaje</p>
+        <textarea class="msj-info" id=""></textarea>
+      </div>
+      <div class="msjStyle">
+        <label for="font">Font Family</label>
+        <select id="font">
+          <option value="'Oswald', sans-serif">Oswald (Negrita/Moderna)</option>
+          <option value="'Roboto Mono', monospace">Roboto Mono (Tech)</option>
+          <option value="'Dancing Script', cursive">
+            Dancing Script (Elegante)
+          </option>
+          <option value="'Playwrite AR', cursive">
+            Playwrite (Manuscrita)
+          </option>
+        </select>
+        <p>Background</p>
+        <input type="color" name="" id="color" />
+      </div>
+      <p class="msjTime">
+        El mensaje se agregara en <span id="countdown">10</span>...
+      </p>
+      <div class="newNotes"></div>
+    </div>
+    <script src="/index.js"></script>
+  </body>
+</html>
